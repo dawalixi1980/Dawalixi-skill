@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-10T15:00:00+08:00",
+  "tool": "guidang.skill",
+  "root": "E:\\AI agent 工作空间\\01 opencode\\09PDF加水印处理",
+  "archive_dir": "归档文件夹",
+  "mode": "move",
+  "hash": "auto",
+  "projects": [
+    {
+      "name": "省道S282线禾塘过圩路段改线工程",
+      "seq": null,
+      "dir_name": null,
+      "source_root": null,
+      "source_roots": [
+        "处理脚本",
+        "核查记录",
+        "签章源",
+        "测试"
+      ],
+      "summary": "159 页施工图 PDF 加水印/动态签章，三遍核查后交付。",
+      "notes": [
+        "原文件只读，输出另存为 `_水印签章.pdf`",
+        "水印按 1:1 叠加，不缩放、不移动",
+        "原表只有编制/复核两栏时，不补审核"
+      ],
+      "scope": [
+        "施工图PDF-省道S282线禾塘过圩路段改线工程12.9.pdf",
+        "施工图PDF-省道S282线禾塘过圩路段改线工程12.9_水印签章.pdf",
+        "处理脚本",
+        "核查记录",
+        "签章源",
+        "测试",
+        "工程图纸PDF水印签章工作流.canvas"
+      ],
+      "files": [
+        {
+          "path": "施工图PDF-省道S282线禾塘过圩路段改线工程12.9.pdf",
+          "category": "01_目标文件",
+          "role": "input"
+        },
+        {
+          "path": "施工图PDF-省道S282线禾塘过圩路段改线工程12.9_水印签章.pdf",
+          "category": "02_成果文件",
+          "role": "output"
+        },
+        {
+          "path": "签章源\\TK-电子签-梁叶何.pdf",
+          "category": "03_源文件",
+          "role": "stamp-source"
+        },
+        {
+          "path": "处理脚本\\process_pdf.py",
+          "category": "04_处理脚本",
+          "role": "script"
+        },
+        {
+          "path": "处理脚本\\verify_geometry5.py",
+          "category": "04_处理脚本",
+          "role": "verify-script"
+        },
+        {
+          "path": "核查记录\\处理报告.md",
+          "category": "05_核查记录",
+          "role": "report"
+        },
+        {
+          "path": "工程图纸PDF水印签章工作流.canvas",
+          "category": "06_工作流",
+          "role": "canvas"
+        },
+        {
+          "path": "测试\\测试.pdf",
+          "category": "07_过程文件",
+          "role": "test"
+        }
+      ],
+      "exclude": [
+        {
+          "path": "工作环境文件",
+          "reason": "跨工程共享的脚本副本，不随本工程归档"
+        }
+      ],
+      "canvas": {
+        "action": "auto",
+        "path": null,
+        "spec": null,
+        "output_name": "工程图纸PDF水印签章工作流.canvas",
+        "keep_working_copy": false
+      }
+    }
+  ]
+}

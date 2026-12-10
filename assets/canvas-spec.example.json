@@ -1,0 +1,102 @@
+{
+  "title": "省道S282线禾塘过圩路段改线工程工作流",
+  "nodes": [
+    {
+      "id": "goal",
+      "text": "# 任务目标\n把 159 页施工图 PDF 处理成带水印/签章的成果 PDF，并完成三遍核查。\n- 原文件只读\n- 输出另存为 `_水印签章.pdf`\n- 用户说“归档”后按 guidang.skill 归档",
+      "group": "目标与约束",
+      "color": "4",
+      "width": 440
+    },
+    {
+      "id": "input_target",
+      "text": "# 输入 1：目标 PDF\n`施工图PDF-省道S282线禾塘过圩路段改线工程12.9.pdf`\n- 只读，不覆盖\n- 先统计页数、页面尺寸、旋转、文字、图片、图框/标题栏",
+      "group": "输入",
+      "color": "1",
+      "width": 440
+    },
+    {
+      "id": "input_watermark",
+      "text": "# 输入 2：水印 PDF\n`TK-电子签-梁叶何.pdf`\n- 三枚签名矢量组合\n- 按原始页面尺寸 1:1 叠加，不缩放、不移动",
+      "group": "输入",
+      "color": "1",
+      "width": 440
+    },
+    {
+      "id": "input_stamp",
+      "text": "# 输入 3：动态签章 PDF\n`提取动态签章.pdf`\n- 编制=梁志华、复核=叶涛、审核=何勇均\n- 提取 `/AP/N` 矢量外观与 `/Subj` 姓名；不截图、不栅格化",
+      "group": "输入",
+      "color": "1",
+      "width": 440
+    },
+    {
+      "id": "constraints",
+      "text": "# 全局约束（每个阶段生效）\n- 原文件只读，任何写入另存新文件\n- 不覆盖、不删除；同名冲突改名并记录\n- 顺序固定：输入 → 分类 → 跳过/CAD/Excel → 三遍核查 → 交付 →（用户说“归档”才归档）\n- 分类有歧义先问，不猜\n- 原表只有“编制/复核”时，不凭空补“审核”",
+      "group": "目标与约束",
+      "color": "2",
+      "width": 440
+    },
+    {
+      "id": "classify",
+      "text": "# 页级分类（按顺序判定）\n1. 前 5 页：跳过\n2. 隔页：正文仅“第X篇……”且 ≤20 字：跳过\n3. Word 转 PDF：含“核对：”签名栏或附件类说明页：跳过\n4. Excel 转 PDF：底部有“编制/复核/审核”标签：插动态签章\n5. CAD 转 PDF：带图框/标题栏/签字栏：插 1:1 水印\n6. 地图/GIS、进度图、CAD 内嵌表格：带图框标题栏按 CAD 处理\n7. 有歧义：列候选页问用户",
+      "group": "处理与核查",
+      "color": "3",
+      "width": 460
+    },
+    {
+      "id": "cad",
+      "text": "# CAD 页：1:1 水印\n- 逐页 `show_pdf_page(wm_page.rect, wm_doc, 0, overlay=True)`\n- 不缩放、不旋转、不重新排版\n- 签名落进图框右下“设计/复核/审核”栏\n- 叠加后原线条、文字、图号不变",
+      "group": "处理与核查",
+      "color": "3",
+      "width": 440
+    },
+    {
+      "id": "excel",
+      "text": "# Excel 页：动态签章\n- 找“编制/复核/审核”紧致 bbox\n- 复制对应 Stamp 矢量 AP，按标签高等比缩放\n- 位置：标签右边 + 2.5pt，垂直居中 + 0.20×标签高\n- 不压文字、表格线、图号\n- 旋转 90° 页面需 +90° Form 包装并反算 Rect",
+      "group": "处理与核查",
+      "color": "3",
+      "width": 440
+    },
+    {
+      "id": "verify",
+      "text": "# 三遍核查（缺一不可）\n1. 结构：页数一致；逐页类型统计；跳过页 0 新增；CAD 页 0 签章；Excel 签章角色/数量正确\n2. 几何：签章在标签右侧、垂直居中、页内；与文字/表格线无相交；水印在标题栏右下且≈1:1\n3. 像素：原/新逐页渲染对比；跳过页零差异；CAD 仅右下变化；Excel 仅底部变化；抽样目视",
+      "group": "处理与核查",
+      "color": "6",
+      "width": 460
+    },
+    {
+      "id": "output",
+      "text": "# 产出\n- `施工图PDF-省道S282线禾塘过圩路段改线工程12.9_水印签章.pdf`\n- `处理报告.md`：总页数、跳过页、CAD/Excel 页数、签章枚数、例外页、核查结果",
+      "group": "产出与归档",
+      "color": "5",
+      "width": 440
+    },
+    {
+      "id": "archive",
+      "text": "# 归档（触发词：“归档”）\n- 目录：`归档文件夹/<序号>_<工程名称>/`\n- 分类：目标/成果/源文件/脚本/核查/工作流/过程\n- 同工程再次归档合并，不新建重复序号\n- 先生成 `归档清单.md`，再重建 `归档索引.md`",
+      "group": "产出与归档",
+      "color": "5",
+      "width": 440
+    }
+  ],
+  "edges": [
+    {"from": "goal", "to": "input_target", "label": "明确范围"},
+    {"from": "input_target", "to": "classify", "label": "目标 PDF 交分类"},
+    {"from": "input_watermark", "to": "cad", "label": "水印供 CAD"},
+    {"from": "input_stamp", "to": "excel", "label": "签章供 Excel"},
+    {"from": "classify", "to": "cad", "label": "CAD 页"},
+    {"from": "classify", "to": "excel", "label": "Excel 页"},
+    {"from": "cad", "to": "verify", "label": "水印完成"},
+    {"from": "excel", "to": "verify", "label": "签章完成"},
+    {"from": "constraints", "to": "classify", "label": "约束贯穿"},
+    {"from": "constraints", "to": "verify", "label": "按约束核查"},
+    {"from": "verify", "to": "output", "label": "三遍核查通过"},
+    {"from": "output", "to": "archive", "label": "用户说“归档”"}
+  ],
+  "groups": [
+    {"id": "g_goal", "label": "目标与约束", "color": "4"},
+    {"id": "g_input", "label": "输入", "color": "1"},
+    {"id": "g_process", "label": "处理与核查", "color": "3"},
+    {"id": "g_out", "label": "产出与归档", "color": "5"}
+  ]
+}
