@@ -1,0 +1,345 @@
+{
+	"nodes": [
+		{
+			"id": "6c3d000000000001",
+			"type": "text",
+			"text": "# 机关格式 Skill · 看懂这张图\n结构化沉淀的公文排版工程经验｜点击节点跳转提示词原文\n[[机关格式/SKILL|↗ 打开 SKILL.md]]",
+			"x": 0,
+			"y": -180,
+			"width": 1140,
+			"height": 130,
+			"color": "6"
+		},
+		{
+			"id": "6c3d000000000002",
+			"type": "text",
+			"text": "## 机关格式\nGB/T 9704-2012\n[[机关格式/SKILL|→ SKILL.md]]",
+			"x": 0,
+			"y": 760,
+			"width": 300,
+			"height": 190,
+			"color": "6"
+		},
+		{
+			"id": "6c3d000000000101",
+			"type": "text",
+			"text": "## 是什么",
+			"x": 420,
+			"y": 90,
+			"width": 220,
+			"height": 70,
+			"color": "5"
+		},
+		{
+			"id": "6c3d000000000111",
+			"type": "text",
+			"text": "[[机关格式/SKILL#定位|结构化工程经验]]",
+			"x": 760,
+			"y": 60,
+			"width": 380,
+			"height": 58,
+			"color": "5"
+		},
+		{
+			"id": "6c3d000000000112",
+			"type": "text",
+			"text": "[[机关格式/SKILL#国标硬规则速查|GB/T 9704-2012 国标]]",
+			"x": 760,
+			"y": 132,
+			"width": 380,
+			"height": 58,
+			"color": "5"
+		},
+		{
+			"id": "6c3d000000000201",
+			"type": "text",
+			"text": "## 如何存在",
+			"x": 420,
+			"y": 336,
+			"width": 220,
+			"height": 70,
+			"color": "6"
+		},
+		{
+			"id": "6c3d000000000211",
+			"type": "text",
+			"text": "[[机关格式/SKILL|SKILL.md 提示词]]",
+			"x": 760,
+			"y": 234,
+			"width": 380,
+			"height": 58,
+			"color": "6"
+		},
+		{
+			"id": "6c3d000000000212",
+			"type": "text",
+			"text": "[[GB-T9704-2012-要点|references 要点速查]]",
+			"x": 760,
+			"y": 306,
+			"width": 380,
+			"height": 58,
+			"color": "6"
+		},
+		{
+			"id": "6c3d000000000213",
+			"type": "text",
+			"text": "[[党政机关公文格式.pdf|标准原文 PDF]]",
+			"x": 760,
+			"y": 378,
+			"width": 380,
+			"height": 58,
+			"color": "6"
+		},
+		{
+			"id": "6c3d000000000214",
+			"type": "text",
+			"text": "[[机关格式白板.canvas|白板导览（本图）]]",
+			"x": 760,
+			"y": 450,
+			"width": 380,
+			"height": 58,
+			"color": "6"
+		},
+		{
+			"id": "6c3d000000000301",
+			"type": "text",
+			"text": "## 如何加载",
+			"x": 420,
+			"y": 582,
+			"width": 220,
+			"height": 70,
+			"color": "3"
+		},
+		{
+			"id": "6c3d000000000311",
+			"type": "text",
+			"text": "[[机关格式/SKILL#调用约束|仅显式「机关格式」触发]]",
+			"x": 760,
+			"y": 552,
+			"width": 380,
+			"height": 58,
+			"color": "3"
+		},
+		{
+			"id": "6c3d000000000312",
+			"type": "text",
+			"text": "[[机关格式/SKILL#调用约束|不自动触发 · 按需加载]]",
+			"x": 760,
+			"y": 624,
+			"width": 380,
+			"height": 58,
+			"color": "3"
+		},
+		{
+			"id": "6c3d000000000401",
+			"type": "text",
+			"text": "## 适合做什么",
+			"x": 420,
+			"y": 900,
+			"width": 220,
+			"height": 70,
+			"color": "4"
+		},
+		{
+			"id": "6c3d000000000411",
+			"type": "text",
+			"text": "[[机关格式/SKILL#工作流程|6 步工作流程]]",
+			"x": 760,
+			"y": 726,
+			"width": 380,
+			"height": 58,
+			"color": "4"
+		},
+		{
+			"id": "6c3d000000000412",
+			"type": "text",
+			"text": "[[机关格式/SKILL#国标硬规则速查|版头 · 主体 · 版记 · 页码]]",
+			"x": 760,
+			"y": 798,
+			"width": 380,
+			"height": 58,
+			"color": "4"
+		},
+		{
+			"id": "6c3d000000000413",
+			"type": "text",
+			"text": "[[机关格式/SKILL#易错点|附件 · 落款 · 印章易错]]",
+			"x": 760,
+			"y": 870,
+			"width": 380,
+			"height": 58,
+			"color": "4"
+		},
+		{
+			"id": "6c3d000000000414",
+			"type": "text",
+			"text": "[[机关格式/SKILL#工程落地经验|python-docx 生成经验]]",
+			"x": 760,
+			"y": 942,
+			"width": 380,
+			"height": 58,
+			"color": "4"
+		},
+		{
+			"id": "6c3d000000000415",
+			"type": "text",
+			"text": "[[机关格式/SKILL#写作经验（非国标）|写作经验（非国标）]]",
+			"x": 760,
+			"y": 1014,
+			"width": 380,
+			"height": 58,
+			"color": "4"
+		},
+		{
+			"id": "6c3d000000000416",
+			"type": "text",
+			"text": "[[机关格式/SKILL#表格排版经验（非国标）|表格排版经验（非国标）]]",
+			"x": 760,
+			"y": 1086,
+			"width": 380,
+			"height": 58,
+			"color": "4"
+		},
+		{
+			"id": "6c3d000000000501",
+			"type": "text",
+			"text": "## 怎么用",
+			"x": 420,
+			"y": 1362,
+			"width": 220,
+			"height": 70,
+			"color": "2"
+		},
+		{
+			"id": "6c3d000000000511",
+			"type": "text",
+			"text": "[[机关格式/SKILL#调用约束|① 确认触发 / 规范]]",
+			"x": 760,
+			"y": 1188,
+			"width": 380,
+			"height": 58,
+			"color": "2"
+		},
+		{
+			"id": "6c3d000000000512",
+			"type": "text",
+			"text": "[[机关格式/SKILL#工作流程|② 确认文种和要素]]",
+			"x": 760,
+			"y": 1260,
+			"width": 380,
+			"height": 58,
+			"color": "2"
+		},
+		{
+			"id": "6c3d000000000513",
+			"type": "text",
+			"text": "[[机关格式/SKILL#参考资料|③ 读要点 / 查原文]]",
+			"x": 760,
+			"y": 1332,
+			"width": 380,
+			"height": 58,
+			"color": "2"
+		},
+		{
+			"id": "6c3d000000000514",
+			"type": "text",
+			"text": "[[机关格式/SKILL#国标硬规则速查|④ 套版面 / 起草]]",
+			"x": 760,
+			"y": 1404,
+			"width": 380,
+			"height": 58,
+			"color": "2"
+		},
+		{
+			"id": "6c3d000000000515",
+			"type": "text",
+			"text": "[[机关格式/SKILL#工程落地经验|⑤ 生成 .docx]]",
+			"x": 760,
+			"y": 1476,
+			"width": 380,
+			"height": 58,
+			"color": "2"
+		},
+		{
+			"id": "6c3d000000000516",
+			"type": "text",
+			"text": "[[机关格式/SKILL#校验清单|⑥ 校验 / 交付]]",
+			"x": 760,
+			"y": 1548,
+			"width": 380,
+			"height": 58,
+			"color": "2"
+		},
+		{
+			"id": "6c3d000000000601",
+			"type": "text",
+			"text": "## 为什么重要",
+			"x": 420,
+			"y": 1716,
+			"width": 220,
+			"height": 70,
+			"color": "1"
+		},
+		{
+			"id": "6c3d000000000611",
+			"type": "text",
+			"text": "[[机关格式/SKILL#国标硬规则速查|标准不靠记忆]]",
+			"x": 760,
+			"y": 1650,
+			"width": 380,
+			"height": 58,
+			"color": "1"
+		},
+		{
+			"id": "6c3d000000000612",
+			"type": "text",
+			"text": "[[机关格式/SKILL#定位|经验结构化沉淀 · 可复用]]",
+			"x": 760,
+			"y": 1722,
+			"width": 380,
+			"height": 58,
+			"color": "1"
+		},
+		{
+			"id": "6c3d000000000613",
+			"type": "text",
+			"text": "[[机关格式/SKILL#定位|可维护 · 可演进]]",
+			"x": 760,
+			"y": 1794,
+			"width": 380,
+			"height": 58,
+			"color": "1"
+		}
+	],
+	"edges": [
+		{"id": "6c3e000000000001", "fromNode": "6c3d000000000002", "fromSide": "right", "toNode": "6c3d000000000101", "toSide": "left", "fromEnd": "none", "toEnd": "arrow", "color": "5"},
+		{"id": "6c3e000000000002", "fromNode": "6c3d000000000002", "fromSide": "right", "toNode": "6c3d000000000201", "toSide": "left", "fromEnd": "none", "toEnd": "arrow", "color": "6"},
+		{"id": "6c3e000000000003", "fromNode": "6c3d000000000002", "fromSide": "right", "toNode": "6c3d000000000301", "toSide": "left", "fromEnd": "none", "toEnd": "arrow", "color": "3"},
+		{"id": "6c3e000000000004", "fromNode": "6c3d000000000002", "fromSide": "right", "toNode": "6c3d000000000401", "toSide": "left", "fromEnd": "none", "toEnd": "arrow", "color": "4"},
+		{"id": "6c3e000000000005", "fromNode": "6c3d000000000002", "fromSide": "right", "toNode": "6c3d000000000501", "toSide": "left", "fromEnd": "none", "toEnd": "arrow", "color": "2"},
+		{"id": "6c3e000000000006", "fromNode": "6c3d000000000002", "fromSide": "right", "toNode": "6c3d000000000601", "toSide": "left", "fromEnd": "none", "toEnd": "arrow", "color": "1"},
+		{"id": "6c3e000000000011", "fromNode": "6c3d000000000101", "fromSide": "right", "toNode": "6c3d000000000111", "toSide": "left", "fromEnd": "none", "toEnd": "arrow", "color": "5"},
+		{"id": "6c3e000000000012", "fromNode": "6c3d000000000101", "fromSide": "right", "toNode": "6c3d000000000112", "toSide": "left", "fromEnd": "none", "toEnd": "arrow", "color": "5"},
+		{"id": "6c3e000000000021", "fromNode": "6c3d000000000201", "fromSide": "right", "toNode": "6c3d000000000211", "toSide": "left", "fromEnd": "none", "toEnd": "arrow", "color": "6"},
+		{"id": "6c3e000000000022", "fromNode": "6c3d000000000201", "fromSide": "right", "toNode": "6c3d000000000212", "toSide": "left", "fromEnd": "none", "toEnd": "arrow", "color": "6"},
+		{"id": "6c3e000000000023", "fromNode": "6c3d000000000201", "fromSide": "right", "toNode": "6c3d000000000213", "toSide": "left", "fromEnd": "none", "toEnd": "arrow", "color": "6"},
+		{"id": "6c3e000000000024", "fromNode": "6c3d000000000201", "fromSide": "right", "toNode": "6c3d000000000214", "toSide": "left", "fromEnd": "none", "toEnd": "arrow", "color": "6"},
+		{"id": "6c3e000000000031", "fromNode": "6c3d000000000301", "fromSide": "right", "toNode": "6c3d000000000311", "toSide": "left", "fromEnd": "none", "toEnd": "arrow", "color": "3"},
+		{"id": "6c3e000000000032", "fromNode": "6c3d000000000301", "fromSide": "right", "toNode": "6c3d000000000312", "toSide": "left", "fromEnd": "none", "toEnd": "arrow", "color": "3"},
+		{"id": "6c3e000000000041", "fromNode": "6c3d000000000401", "fromSide": "right", "toNode": "6c3d000000000411", "toSide": "left", "fromEnd": "none", "toEnd": "arrow", "color": "4"},
+		{"id": "6c3e000000000042", "fromNode": "6c3d000000000401", "fromSide": "right", "toNode": "6c3d000000000412", "toSide": "left", "fromEnd": "none", "toEnd": "arrow", "color": "4"},
+		{"id": "6c3e000000000043", "fromNode": "6c3d000000000401", "fromSide": "right", "toNode": "6c3d000000000413", "toSide": "left", "fromEnd": "none", "toEnd": "arrow", "color": "4"},
+		{"id": "6c3e000000000044", "fromNode": "6c3d000000000401", "fromSide": "right", "toNode": "6c3d000000000414", "toSide": "left", "fromEnd": "none", "toEnd": "arrow", "color": "4"},
+		{"id": "6c3e000000000045", "fromNode": "6c3d000000000401", "fromSide": "right", "toNode": "6c3d000000000415", "toSide": "left", "fromEnd": "none", "toEnd": "arrow", "color": "4"},
+		{"id": "6c3e000000000046", "fromNode": "6c3d000000000401", "fromSide": "right", "toNode": "6c3d000000000416", "toSide": "left", "fromEnd": "none", "toEnd": "arrow", "color": "4"},
+		{"id": "6c3e000000000051", "fromNode": "6c3d000000000501", "fromSide": "right", "toNode": "6c3d000000000511", "toSide": "left", "fromEnd": "none", "toEnd": "arrow", "color": "2"},
+		{"id": "6c3e000000000052", "fromNode": "6c3d000000000501", "fromSide": "right", "toNode": "6c3d000000000512", "toSide": "left", "fromEnd": "none", "toEnd": "arrow", "color": "2"},
+		{"id": "6c3e000000000053", "fromNode": "6c3d000000000501", "fromSide": "right", "toNode": "6c3d000000000513", "toSide": "left", "fromEnd": "none", "toEnd": "arrow", "color": "2"},
+		{"id": "6c3e000000000054", "fromNode": "6c3d000000000501", "fromSide": "right", "toNode": "6c3d000000000514", "toSide": "left", "fromEnd": "none", "toEnd": "arrow", "color": "2"},
+		{"id": "6c3e000000000055", "fromNode": "6c3d000000000501", "fromSide": "right", "toNode": "6c3d000000000515", "toSide": "left", "fromEnd": "none", "toEnd": "arrow", "color": "2"},
+		{"id": "6c3e000000000056", "fromNode": "6c3d000000000501", "fromSide": "right", "toNode": "6c3d000000000516", "toSide": "left", "fromEnd": "none", "toEnd": "arrow", "color": "2"},
+		{"id": "6c3e000000000061", "fromNode": "6c3d000000000601", "fromSide": "right", "toNode": "6c3d000000000611", "toSide": "left", "fromEnd": "none", "toEnd": "arrow", "color": "1"},
+		{"id": "6c3e000000000062", "fromNode": "6c3d000000000601", "fromSide": "right", "toNode": "6c3d000000000612", "toSide": "left", "fromEnd": "none", "toEnd": "arrow", "color": "1"},
+		{"id": "6c3e000000000063", "fromNode": "6c3d000000000601", "fromSide": "right", "toNode": "6c3d000000000613", "toSide": "left", "fromEnd": "none", "toEnd": "arrow", "color": "1"}
+	]
+}
